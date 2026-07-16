@@ -25,7 +25,7 @@
        </head>
     <body>
 <marquee behavior="scroll" direction="left" scrollamount="6" style="color: #ff0000; font-weight: bold; font-size: 22px; background-color: rgba(255, 255, 255, 0.85); padding: 12px 0px; position: absolute; top: 0; left: 0; z-index: 1000; width: 100%; border-bottom: 1px solid #ccc; box-shadow: 0px 2px 5px rgba(0,0,0,0.1);">
-            PETA SEBARAN FASILITAS KESEHATAN DI KABUPATEN BLITAR - NAUFAL ATHIF MUHAMMAD - PEMINATAN EPIDEMIOLOGI
+            PETA SEBARAN FASILITAS KESEHATAN DI KABUPATEN BLITAR - NAUFAL ATHIF MUHAMMAD 11231010000049 - PEMINATAN EPIDEMIOLOGI
         </marquee>
 
         <div id="map">
@@ -574,6 +574,9 @@
                     <tr>\
                         <th scope="row">Foto_Faske</th>\
                         <td>' + (feature.properties['Foto_Faske'] !== null ? '<img src="images/' + String(feature.properties['Foto_Faske']).replace(/[\\/:]/g, '_').trim().replace(/'/g, '\'').replace(/"/g, '&quot;') + '">' : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['titkor'] !== null ? autolinker.link(String(feature.properties['titkor']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
